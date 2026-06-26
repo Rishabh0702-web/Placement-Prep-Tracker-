@@ -1,9 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    serverComponentsExternalPackages: ['groq-sdk'],
-  },
-  // Allow recharts and other client-only modules
+  serverExternalPackages: ['groq-sdk'],
   transpilePackages: ['recharts'],
   images: {
     remotePatterns: [],
